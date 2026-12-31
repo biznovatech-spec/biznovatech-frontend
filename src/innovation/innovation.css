@@ -1,0 +1,23 @@
+.innovation-stack, .innovation-comment { display: grid; gap: 14px; }
+.innovation-identity { display: flex; align-items: flex-start; gap: 12px; }
+.innovation-logo { display: grid; place-items: center; flex: none; width: 48px; height: 48px; padding: 6px; color: var(--color-electric); border: 1px solid #345d74; border-radius: 9px; background: #09263a; }
+.innovation-logo img { width: 100%; height: 100%; object-fit: contain; }
+.innovation-copy { white-space: pre-wrap; overflow-wrap: anywhere; }
+.innovation-cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 295px), 1fr)); gap: 13px; margin-top: 9px; }
+.innovation-card { display: grid; align-content: start; gap: 12px; min-width: 0; border: 1px solid var(--biz-border); border-radius: var(--biz-radius); padding: 17px; background: linear-gradient(140deg, #10283b, #0b1829 75%); }
+.innovation-card h3 { margin: 0 0 4px; font-size: 18px; font-weight: 700; }
+.innovation-card p, .innovation-card small { color: var(--biz-soft); overflow-wrap: anywhere; }
+.innovation-card .biz-actions a { display: inline-flex; align-items: center; gap: 4px; color: #9beaf6; }
+.innovation-finance { display: grid; gap: 12px; padding: 13px 0; border-top: 1px solid var(--biz-border); }
+.innovation-finance h3 { font-weight: 700; }
+.innovation-steps, .innovation-tabs { display: flex; flex-wrap: wrap; gap: 7px; padding: 0; margin: 0 0 13px; list-style: none; }
+.innovation-steps li { font-size: 12px; padding: 6px 9px; border: 1px solid var(--biz-border); border-radius: 6px; color: var(--biz-soft); }
+.innovation-steps li[aria-current="step"] { color: #b8f4ff; border-color: #328aa1; background: #0e2d3e; }
+.innovation-brief { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 180px), 1fr)); gap: 13px; }
+.innovation-brief dt { color: var(--biz-soft); font-size: 12px; margin-top: 9px; }
+.innovation-brief dd { margin: 3px 0 0; white-space: pre-wrap; overflow-wrap: anywhere; }
+.innovation-timeline { display: grid; gap: 9px; list-style: none; padding: 0; }
+.innovation-timeline li { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 10px; border-left: 2px solid #278eaa; background: #0b2032; border-radius: 4px; padding: 10px 13px; }
+.innovation-board.biz-kanban { display: grid; grid-auto-flow: column; grid-template-columns: unset; grid-auto-columns: minmax(174px, 1fr); overflow-x: auto; padding-bottom: 6px; }
+.innovation-board progress { accent-color: var(--color-electric); width: 100%; }
+.corporate-city:has(.module-cards) { overflow: auto; }
