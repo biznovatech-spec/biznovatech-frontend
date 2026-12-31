@@ -1,0 +1,22 @@
+# Dependencias
+node_modules/
+
+# Compilación
+dist/
+.vite/
+*.tsbuildinfo
+
+# Variables de entorno
+.env
+.env.*
+!.env.example
+
+# Pruebas y registros
+coverage/
+*.log
+
+# Sistema y editores
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
